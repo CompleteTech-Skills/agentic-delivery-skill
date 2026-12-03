@@ -99,7 +99,7 @@ Rendered artifacts are drafts. Replace placeholders with verified client, scope,
 
 ## Example
 
-![Launch Readiness Checklist preview](assets/examples/example.webp)
+![Launch Readiness Checklist preview](assets/examples/example.png)
 
 Example files: [Markdown](assets/examples/example.md) · [PDF](assets/examples/example.pdf) · [DOCX](assets/examples/example.docx).
 
