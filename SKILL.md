@@ -16,7 +16,7 @@ metadata:
       - kind: uv
         package: pypdfium2==5.8.0
       - kind: uv
-        package: pillow==12.2.0
+        package: pillow==13.0.0
       - kind: uv
         package: pyyaml==6.0.3
 ---
@@ -107,7 +107,7 @@ Choose by the current operational event first.
 
 | Capability | Boundary |
 |---|---|
-| Files read | Bundled templates, references, examples, `assets/logo.png`, and user-provided Markdown or variable inputs. |
+| Files read | Bundled templates, references, examples, brand image assets, and user-provided Markdown or variable inputs. |
 | Files written | Only user-selected `--out`, `--png`, `--markdown-out`, or default `output/` artifact paths. |
 | Local commands | `scripts/render_delivery.py` and `scripts/render_pdf.py`. |
 | Not required | Network access, credential access, persistence, privilege escalation, destructive file operations, background services, or project-system API calls. |
@@ -120,7 +120,7 @@ Choose by the current operational event first.
 | List artifacts for a stage | `python3 scripts/render_delivery.py --stage status --list` |
 | Render a kickoff agenda | `python3 scripts/render_delivery.py --template kickoff-agenda --var client_name=Acme --var workflow="support triage"` |
 
-| Output Rule | Requirement |
+| Output Standard | Requirement |
 |---|---|
 | Draft status | Rendered artifacts remain drafts until verified by the delivery owner. |
 | Placeholders | Replace every placeholder with verified project facts before sending, storing, or using as evidence. |
@@ -157,13 +157,13 @@ python3 scripts/render_delivery.py --template launch-readiness-checklist \
 
 | Existing Markdown Render | Command |
 |---|---|
-| Convert delivery Markdown to PDF | `python3 scripts/render_pdf.py --markdown artifact.md --out artifact.pdf --logo assets/logo.png --title "Launch Readiness Checklist" --doc-type "DELIVERY ARTIFACT"` |
+| Convert delivery Markdown to PDF | `python3 scripts/render_pdf.py --markdown artifact.md --out artifact.pdf --title "Launch Readiness Checklist" --doc-type "DELIVERY ARTIFACT"` |
 
 | Rendering Support | Details |
 |---|---|
 | Markdown subset | `#`, `##`, `###`, paragraphs, `-` bullets, tables, `>` callouts, `**bold**`, and `[PAGE_BREAK]`. |
 | Required package | `reportlab==4.5.1` for PDF rendering. |
-| Optional preview packages | `pypdfium2==5.8.0` and `pillow==12.2.0` for `--png`. |
+| Optional preview packages | `pypdfium2==5.8.0` and `pillow==13.0.0` for `--png`. |
 | Example output | See `assets/examples/` for rendered Markdown, PDF, and PNG artifacts. |
 
 ## Network Boundary
