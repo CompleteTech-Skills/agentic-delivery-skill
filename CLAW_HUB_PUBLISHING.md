@@ -8,7 +8,7 @@ The ClawHub bundle is intended to include text-based skill material only:
 
 - `SKILL.md`, `README.md`, `QUALITY.md`, and this file
 - `agents/openai.yaml`
-- `pyproject.toml`
+- `ruff.toml`
 - `.github/workflows/quality.yml`
 - `scripts/*.py`
 - `references/` text files, schemas, catalogs, and examples
