@@ -22,7 +22,7 @@ Part of the CompleteTech LLC agentic services skill library. This skill supports
 - Homepage: https://github.com/CompleteTech-Skills/agentic-delivery-skill
 - README: https://github.com/CompleteTech-Skills/agentic-delivery-skill#readme
 - Runtime binaries: `python3`
-- Python packages: `reportlab==4.5.1`, `pyyaml==6.0.3` (optional PNG preview: `pypdfium2==5.8.0`, `pillow==12.2.0`)
+- Python packages: `reportlab==4.5.1`, `pyyaml==6.0.3` (optional PNG preview: `pypdfium2==5.8.0`, `pillow==13.0.0`)
 - Intended registry/discovery tags: `latest`, `completetech`, `codex-skill`, `agentic-development`, `agentic-workflows`, `delivery`, `project-management`, `handoff`, `pdf`, `pdf-generator`
 - License: repository code, templates, and documentation use MIT; published by CompleteTech on ClawHub.
 - Brand assets: CompleteTech LLC names, logos, seals, and brand assets are reserved; see `BRAND_ASSETS.md`.
@@ -92,18 +92,19 @@ Example files: [Markdown](assets/examples/example.md) · [PDF](assets/examples/e
 - Open items and approval gates tracked before the acceptance demonstration.
 - Launch blocked until security signoff and sponsor go/no-go are recorded.
 
-Generate it in one command (branded PDF + Markdown):
+Rebuild a copy of the packaged PDF from the curated example Markdown. For this command only, `RL_useA85=0` keeps ReportLab's lossless Flate compression and avoids long ASCII85 lines that block SkillEvaluator's credential check.
 
 ```bash
 pip install -r requirements.txt
-python3 scripts/render_delivery.py --template launch-readiness-checklist \
-  --out assets/examples/example.pdf --png assets/examples/example.png \
-  --markdown-out assets/examples/example.md \
+RL_useA85=0 python3 scripts/render_pdf.py \
+  --markdown assets/examples/example.md --out output/example.pdf \
   --logo assets/logo.png --title "Launch Readiness Checklist" --doc-type "DELIVERY ARTIFACT" \
-  --subtitle "Northwind Trading Co. — Support Email Triage Agent (Pilot)" --meta "DOCUMENT NO.=DEL-2026-0233" --meta "DATE=2026-06-12"
+  --subtitle "Northwind Trading Co. — Support Email Triage Agent (Pilot)" \
+  --meta "DOCUMENT NO.=DEL-2026-0233" --meta "DATE=2026-06-12" --meta "PHASE=Pre-acceptance" \
+  --footer "CompleteTech LLC — delivery artifact — demonstration data"
 ```
 
-The committed `example.{md,pdf,png}` use curated, realistic demonstration data for the Northwind Trading Co. support-triage pilot; pass `--var key=value` to fill template placeholders with your own facts.
+Compare all three pages with the packaged PDF before replacing it. To draft a separate checklist with your own facts, use `scripts/render_delivery.py --template launch-readiness-checklist` and pass `--var key=value` for each placeholder.
 
 ## Brand Notes
 
