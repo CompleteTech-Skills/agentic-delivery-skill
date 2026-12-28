@@ -1,0 +1,151 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Create branded CompleteTech LLC delivery execution PDFs (kickoff, status, evaluation, launch readiness, handoff) for agentic pilots.",
+   "icon_sha256": "de991e2b5bd60d1d0139f283b67bde5a75662d4ca14722d923278583fe199724",
+   "language": "Python",
+   "license": "MIT",
+   "override_sha256": "aea866397939d23c26157263cbbaaad1048ec6d9e2d13aa2e54960e527f2d613",
+   "owner": "CompleteTech-Skills",
+   "repo": "agentic-delivery-skill",
+   "topics": [
+    "agent-skills",
+    "agentic-ai",
+    "agentic-development",
+    "agentic-workflows",
+    "claude-skill",
+    "codex-skill",
+    "completetech",
+    "delivery",
+    "pdf-generator",
+    "project-management"
+   ],
+   "type": "agent-skills",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "62cacd1a1e59a13dae65fdd2f799344d0b79d9e08fd74432170bda527b74e765"
+   },
+   "assets/examples/example.png": {
+    "sha256": "35d762549aa35786abdf8de1ffb64d833e2695821dbaea9bf1ee9c62ee09fc7f"
+   },
+   "docs/images/banner.png": {
+    "sha256": "23de9436e3e458e99406088b271b1e8b022832de8f46559cae85b4ba985170d2"
+   },
+   "docs/images/card.svg": {
+    "sha256": "42d42082c621bfd1ef4b81e2e2f8bb48ef5a637e52766af3759a2f679a019183"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "e590a49881d01027ea8e34939563575abde1d1c9c6548d06a3ac4242b850372b",
+ "inputs": {
+  "description": "Create branded CompleteTech LLC delivery execution PDFs (kickoff, status, evaluation, launch readiness, handoff) for agentic pilots.",
+  "icon_sha256": "de991e2b5bd60d1d0139f283b67bde5a75662d4ca14722d923278583fe199724",
+  "language": "Python",
+  "license": "MIT",
+  "override_sha256": "aea866397939d23c26157263cbbaaad1048ec6d9e2d13aa2e54960e527f2d613",
+  "owner": "CompleteTech-Skills",
+  "repo": "agentic-delivery-skill",
+  "topics": [
+   "agent-skills",
+   "agentic-ai",
+   "agentic-development",
+   "agentic-workflows",
+   "claude-skill",
+   "codex-skill",
+   "completetech",
+   "delivery",
+   "pdf-generator",
+   "project-management"
+  ],
+  "type": "agent-skills",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 112023,
+   "chips": [
+    {
+     "box": [
+      520,
+      241.5,
+      170.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "topics",
+     "text": "Claude · Codex"
+    },
+    {
+     "box": [
+      702.0,
+      241.5,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    },
+    {
+     "box": [
+      810.1,
+      241.5,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "e590a49881d01027ea8e34939563575abde1d1c9c6548d06a3ac4242b850372b",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1248476280,
+   "scale": 2,
+   "sha256": "23de9436e3e458e99406088b271b1e8b022832de8f46559cae85b4ba985170d2"
+  },
+  "card.svg": {
+   "bytes": 23349,
+   "fingerprint": "e590a49881d01027ea8e34939563575abde1d1c9c6548d06a3ac4242b850372b",
+   "repository_id": 1248476280,
+   "sha256": "42d42082c621bfd1ef4b81e2e2f8bb48ef5a637e52766af3759a2f679a019183"
+  }
+ },
+ "provenance": {
+  "fingerprint": "e590a49881d01027ea8e34939563575abde1d1c9c6548d06a3ac4242b850372b",
+  "first_run_at": "2026-12-28T22:56:42Z",
+  "last_changed_at": "2026-12-28T22:56:42Z",
+  "last_run_at": "2026-12-28T22:56:42Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/examples/example.png",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-Skills/agentic-delivery-skill",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
