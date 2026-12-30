@@ -1,5 +1,5 @@
 {
- "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
  "evidence": {
   "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
   "inputs": {
@@ -44,13 +44,13 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "e590a49881d01027ea8e34939563575abde1d1c9c6548d06a3ac4242b850372b",
+ "fingerprint": "9dd8dfbdae8d21a08bcaa260e398a1752ea6057ab80742e51c2b9f4d472c98a0",
  "inputs": {
   "description": "Create branded CompleteTech LLC delivery execution PDFs (kickoff, status, evaluation, launch readiness, handoff) for agentic pilots.",
   "icon_sha256": "de991e2b5bd60d1d0139f283b67bde5a75662d4ca14722d923278583fe199724",
   "language": "Python",
   "license": "MIT",
-  "override_sha256": "aea866397939d23c26157263cbbaaad1048ec6d9e2d13aa2e54960e527f2d613",
+  "override_sha256": "f46a151e1a84a9108512e1fb71fc68b750ab482c0ed0d524c1c90c08527d3b41",
   "owner": "CompleteTech-Skills",
   "repo": "agentic-delivery-skill",
   "topics": [
@@ -70,43 +70,43 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 112023,
+   "bytes": 111287,
    "chips": [
     {
      "box": [
       520,
       241.5,
-      170.0,
+      111.2,
       38
      ],
      "kind": "attr",
-     "source": "topics",
-     "text": "Claude · Codex"
+     "source": "override",
+     "text": "Python 3"
     },
     {
      "box": [
-      702.0,
+      643.2,
       241.5,
-      96.1,
+      59.1,
       38
      ],
      "kind": "attr",
-     "source": "meta",
-     "text": "Python"
+     "source": "override",
+     "text": "CLI"
     },
     {
      "box": [
-      810.1,
+      714.3,
       241.5,
-      63.6,
+      123.3,
       38
      ],
      "kind": "attr",
-     "source": "license",
-     "text": "MIT"
+     "source": "override",
+     "text": "Local only"
     }
    ],
-   "fingerprint": "e590a49881d01027ea8e34939563575abde1d1c9c6548d06a3ac4242b850372b",
+   "fingerprint": "9dd8dfbdae8d21a08bcaa260e398a1752ea6057ab80742e51c2b9f4d472c98a0",
    "icon_source": "repo",
    "px": [
     2560,
@@ -114,13 +114,13 @@
    ],
    "repository_id": 1248476280,
    "scale": 2,
-   "sha256": "23de9436e3e458e99406088b271b1e8b022832de8f46559cae85b4ba985170d2"
+   "sha256": "72dbcdd7480ef270fe4681c73c1832de80957d5a7762b7789a1883586d59c4d8"
   },
   "card.svg": {
-   "bytes": 23349,
-   "fingerprint": "e590a49881d01027ea8e34939563575abde1d1c9c6548d06a3ac4242b850372b",
+   "bytes": 22902,
+   "fingerprint": "9dd8dfbdae8d21a08bcaa260e398a1752ea6057ab80742e51c2b9f4d472c98a0",
    "repository_id": 1248476280,
-   "sha256": "42d42082c621bfd1ef4b81e2e2f8bb48ef5a637e52766af3759a2f679a019183"
+   "sha256": "25a51a5fcb5787b544e80bc506543e0da3208aba22183bcd7eaa956a647b0585"
   }
  },
  "provenance": {
