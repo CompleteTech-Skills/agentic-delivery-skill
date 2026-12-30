@@ -36,13 +36,13 @@ Part of the CompleteTech LLC agentic services skill library. This skill supports
 ## OpenClaw / ClawHub Metadata
 
 - Skill key: `agentic-delivery-skill`
-- Version-ready metadata: `1.0.9`
+- Version: `1.0.9`
 - Homepage: https://github.com/CompleteTech-Skills/agentic-delivery-skill
 - README: https://github.com/CompleteTech-Skills/agentic-delivery-skill#readme
 - Runtime binaries: `python3`
 - Python packages: `reportlab==4.5.1`, `pyyaml==6.0.3` (optional PNG preview: `pypdfium2==5.8.0`, `pillow==13.0.0`)
 - Intended registry/discovery tags: `latest`, `completetech`, `codex-skill`, `agentic-development`, `agentic-workflows`, `delivery`, `project-management`, `handoff`, `pdf`, `pdf-generator`
-- License: repository code, templates, and documentation use MIT; published by CompleteTech on ClawHub.
+- License: repository code, templates, and documentation use MIT (see `LICENSE`). ClawHub publishes skills under MIT-0. The repository is prepared for ClawHub publishing and is not yet published (see `CLAW_HUB_PUBLISHING.md`).
 - Brand assets: CompleteTech LLC names, logos, seals, and brand assets are reserved; see `BRAND_ASSETS.md`.
 
 ## Workflow Diagram
@@ -72,6 +72,7 @@ flowchart LR
 - Selects the right delivery artifact by operational event.
 - Drafts kickoff agendas, access checklists, project plans, milestone trackers, status updates, decision logs, risk/issue logs, change requests, prototype reviews, evaluation reports, acceptance packets, launch readiness checks, monitoring plans, support plans, handoff docs, runbooks, quickstarts, closeout summaries, and escalation procedures.
 - Helps run the engagement cleanly and feeds verified delivery facts back into proposal, contract, invoice, email, discovery, and certificate workflows.
+- Renders selected catalog templates as Markdown and branded PDF, with optional PNG previews.
 - Keeps delivery focused on practical, bounded agentic workflow implementation with human approval gates, evaluation evidence, logs, monitoring, documentation, support, and handoff.
 
 ## Contents
@@ -83,11 +84,16 @@ flowchart LR
 - `references/delivery-positioning.md` - CompleteTech LLC delivery language and guardrails.
 - `scripts/render_delivery.py` - deterministic template listing and rendering helper.
 - `scripts/render_pdf.py` - branded CompleteTech PDF generator (Markdown -> PDF + optional PNG preview).
+- `references/template-index.json` - template IDs with their stage and type, read by `render_delivery.py`.
+- `assets/examples/` - committed demonstration artifacts: Markdown, PDF, DOCX, and PNG preview.
+- `scripts/validate_quality.py` - local quality gates: lint, parsing, diagrams, smoke tests, and the ClawHub bundle check.
+- `tests/test_package_contract.py` - package contract regression tests.
 - `requirements.txt` - Python dependencies for branded PDF rendering.
 
 ## Quick Start
 
 ```bash
+pip install -r requirements.txt
 python3 scripts/render_delivery.py --list
 python3 scripts/render_delivery.py \
   --template kickoff-agenda \
@@ -97,9 +103,11 @@ python3 scripts/render_delivery.py \
 
 Rendered artifacts are drafts. Replace placeholders with verified client, scope, schedule, approval, risk, test, support, and handoff details before use.
 
+The catalog renderer reads templates from `references/delivery-catalog.md` and `references/template-index.json`. Use `--no-pdf` to print Markdown without rendering a PDF. PDF output requires `reportlab`; without it, the renderer prints the Markdown and skips the PDF. PNG previews also require `pypdfium2` and `pillow`.
+
 ## Example
 
-![Launch Readiness Checklist preview](assets/examples/example.png)
+Preview: [Launch Readiness Checklist PNG](assets/examples/example.png).
 
 Example files: [Markdown](assets/examples/example.md) · [PDF](assets/examples/example.pdf) · [DOCX](assets/examples/example.docx).
 

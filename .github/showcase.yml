@@ -1,2 +1,4 @@
 for: CompleteTech-Skills/agentic-delivery-skill
 subtitle: Delivery PDFs from kickoff to handoff
+chips:
+  attrs: ["Python 3", "CLI", "Local only"]
